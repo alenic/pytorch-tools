@@ -7,7 +7,6 @@ from torchvision.transforms.v2 import MixUp
 
 
 class FilteredMixup(MixUp):
-
     def __init__(
         self,
         num_classes: int,
